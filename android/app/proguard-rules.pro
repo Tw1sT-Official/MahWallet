@@ -1,0 +1,2 @@
+-keep class com.tw1st.mah_wallet.** { *; }
+-dontwarn androidx.biometric.**
